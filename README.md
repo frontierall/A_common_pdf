@@ -4,6 +4,7 @@
 
 ## 260826_프로덕트과정2기
 - `00_Introduce_V10_260826.pdf` — 생성형 AI 프로덕트 마스터 2기 과정 소개
+- `00_Introduce_V10_260826_bak.pdf` — 위 문서의 수정 전 원본 백업
 
 ## 260618_DA
 - `delivery_time_analysis_claude.pdf` — 배달 시간 분석 리포트 (Claude)
