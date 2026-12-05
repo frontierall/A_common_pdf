@@ -3,7 +3,7 @@
 공유용 PDF 리포트를 모아두는 저장소입니다. GitHub Pages에서 [index.html](index.html)로 목록을 확인할 수 있습니다.
 
 ## 261205_dihacle
-- `index.html` — 디하클 특강 「처음 만나는 Claude Code — 설치부터 매일 아침 자동화까지」 슬라이드 (47장, ← → 로 넘기기)
+- `index.html` — 디하클 특강 「처음 만나는 Claude Code — 설치부터 매일 아침 자동화까지」 슬라이드 (49장, ← → 로 넘기기)
 
 ## 260826_프로덕트과정2기
 - `00_Introduce_V10_260826.pdf` — 생성형 AI 프로덕트 마스터 2기 과정 소개
